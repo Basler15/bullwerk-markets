@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scanner": "Bullwerk Markets V1.1",
-  "generated_at": "2026-12-05T03:45:21.845354+00:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-08T07:50:24.711302+00:00",
+  "as_of": "2026-12-07",
   "market_gate": {
     "allowed": false,
     "farbe": null,
@@ -19,64 +19,64 @@
   },
   "overview": [
     {
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "score": 56.7,
-      "as_of": "2026-12-04"
-    },
-    {
       "symbol": "PLTR",
       "name": "Palantir",
-      "score": 54.5,
-      "as_of": "2026-12-04"
+      "score": 56.2,
+      "as_of": "2026-12-07"
     },
     {
-      "symbol": "COHR",
-      "name": "Coherent",
-      "score": 50.0,
-      "as_of": "2026-12-04"
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "score": 53.3,
+      "as_of": "2026-12-07"
     },
     {
       "symbol": "KEYS",
       "name": "Keysight Technologies",
-      "score": 50.0,
-      "as_of": "2026-12-04"
+      "score": 51.7,
+      "as_of": "2026-12-07"
     },
     {
       "symbol": "APH",
       "name": "Amphenol",
-      "score": 46.7,
-      "as_of": "2026-12-04"
+      "score": 50.0,
+      "as_of": "2026-12-07"
     },
     {
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "score": 45.0,
-      "as_of": "2026-12-04"
+      "symbol": "COHR",
+      "name": "Coherent",
+      "score": 46.7,
+      "as_of": "2026-12-07"
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
+      "score": 45.0,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies",
       "score": 41.7,
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "score": 34.5,
+      "as_of": "2026-12-07"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "score": 33.8,
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-07"
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "score": 33.7,
-      "as_of": "2026-12-04"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "score": 32.8,
-      "as_of": "2026-12-04"
+      "score": 28.7,
+      "as_of": "2026-12-07"
     }
   ],
   "selection": [],
