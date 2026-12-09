@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scanner": "Bullwerk Markets V1.1",
-  "generated_at": "2026-12-08T07:50:24.711302+00:00",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-09T06:58:13.482695+00:00",
+  "as_of": "2026-12-08",
   "market_gate": {
     "allowed": false,
     "farbe": null,
@@ -21,62 +21,62 @@
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "score": 56.2,
-      "as_of": "2026-12-07"
+      "score": 61.2,
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake",
-      "score": 53.3,
-      "as_of": "2026-12-07"
+      "score": 56.7,
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "KEYS",
       "name": "Keysight Technologies",
       "score": 51.7,
-      "as_of": "2026-12-07"
-    },
-    {
-      "symbol": "APH",
-      "name": "Amphenol",
-      "score": 50.0,
-      "as_of": "2026-12-07"
-    },
-    {
-      "symbol": "COHR",
-      "name": "Coherent",
-      "score": 46.7,
-      "as_of": "2026-12-07"
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "score": 45.0,
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies",
-      "score": 41.7,
-      "as_of": "2026-12-07"
+      "score": 48.3,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol",
+      "score": 45.0,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent",
+      "score": 45.0,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "score": 38.3,
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "score": 34.5,
-      "as_of": "2026-12-07"
+      "score": 37.8,
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "score": 33.8,
-      "as_of": "2026-12-07"
+      "as_of": "2026-12-08"
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "score": 28.7,
-      "as_of": "2026-12-07"
+      "score": 27.0,
+      "as_of": "2026-12-08"
     }
   ],
   "selection": [],
