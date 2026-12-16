@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:10:07.993337+00:00",
+  "updated": "2026-12-16T15:57:57.960725+00:00",
   "source": "Financial Modeling Prep",
   "version": "bullwerk-market-data-v6",
   "scoreVersion": "bullwerk-technical-v1",
@@ -7,57 +7,65 @@
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 327.68,
-      "change": -4.99,
-      "changePercentage": -1.49998,
-      "volume": 39657586.0,
-      "dayHigh": 333.37,
-      "dayLow": 327.68,
+      "price": 324.68,
+      "change": -3.0,
+      "changePercentage": -0.91553,
+      "volume": 12477898.0,
+      "dayHigh": 327.315,
+      "dayLow": 323.2,
       "technical": {
         "breakoutTrigger20": 359.5,
-        "distanceToTriggerPct": -8.85118219749652,
+        "distanceToTriggerPct": -9.685674547983304,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 359.5,
-        "distanceTo4WeekHighPct": -8.85118219749652,
+        "distanceTo4WeekHighPct": -9.685674547983304,
         "high52WeekCalculated": 360.83,
-        "distanceTo52WeekHighPct": -9.187151844358832,
+        "distanceTo52WeekHighPct": -10.018568300861897,
         "ma20": 347.9235,
         "ma50": 345.8456,
-        "distanceToMA20Pct": -5.818376740864006,
-        "distanceToMA50Pct": -5.25251730830173,
+        "distanceToMA20Pct": -6.680635254589006,
+        "distanceToMA50Pct": -6.1199564198590295,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": true,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 41855494.0,
-        "volumeRatio20": 0.9474881839884628,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 41885481.05,
+        "volumeRatio20": 0.29790508995479237,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 8.262369135915511,
         "recentRange5Pct": 8.002930134603067,
         "previousRange5Pct": 3.194460607471186,
         "compressionRatio": 2.5052524097138216,
-        "technicalScore": 4,
+        "technicalScore": 3,
         "technicalGrade": "WEAK",
         "technicalBreakdown": {
           "box": 3,
           "proximity": 0,
           "structure": 0,
           "compression": 0,
-          "highProximity": 1,
+          "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 326.58,
+          "high": 327.315,
+          "low": 323.2,
+          "close": 324.70499,
+          "volume": 11721375.0
+        },
         {
           "date": "2026-12-15",
           "open": 332.21,
           "high": 333.38,
           "low": 327.63,
           "close": 327.68,
-          "volume": 39390870.0
+          "volume": 39990611.0
         },
         {
           "date": "2026-12-14",
@@ -2122,47 +2130,39 @@
           "low": 278.59,
           "close": 280.7,
           "volume": 43989100.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 286.2,
-          "high": 288.62,
-          "low": 283.3,
-          "close": 284.15,
-          "volume": 43538700.0
         }
       ]
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 422.28,
-      "change": -5.91,
-      "changePercentage": -1.38023,
-      "volume": 30524685.0,
-      "dayHigh": 436.3,
-      "dayLow": 421.42,
+      "price": 420.655,
+      "change": -1.625,
+      "changePercentage": -0.38482,
+      "volume": 7354962.0,
+      "dayHigh": 425.615,
+      "dayLow": 419.21,
       "technical": {
         "breakoutTrigger20": 526.49,
-        "distanceToTriggerPct": -19.793348401679054,
+        "distanceToTriggerPct": -20.101996239244812,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 526.49,
-        "distanceTo4WeekHighPct": -19.793348401679054,
+        "distanceTo4WeekHighPct": -20.101996239244812,
         "high52WeekCalculated": 559.15,
-        "distanceTo52WeekHighPct": -24.478225878565684,
+        "distanceTo52WeekHighPct": -24.768845569167485,
         "ma20": 472.5195,
         "ma50": 507.19239999999996,
-        "distanceToMA20Pct": -10.632259621031515,
-        "distanceToMA50Pct": -16.741654646244697,
+        "distanceToMA20Pct": -10.976160772200938,
+        "distanceToMA50Pct": -17.062045882390986,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 27601474.3,
-        "volumeRatio20": 1.1059077739191634,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 27640088.15,
+        "volumeRatio20": 0.2660976318196004,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 13.47824023539462,
         "recentRange5Pct": 11.736509895116505,
         "previousRange5Pct": 7.192970658776597,
@@ -2177,16 +2177,24 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 422.916,
+          "high": 425.615,
+          "low": 419.21,
+          "close": 419.76,
+          "volume": 7040802.0
+        },
         {
           "date": "2026-12-15",
           "open": 434.05,
           "high": 436.3,
           "low": 421.42,
           "close": 422.28,
-          "volume": 30348424.0
+          "volume": 31120701.0
         },
         {
           "date": "2026-12-14",
@@ -4251,47 +4259,39 @@
           "low": 476.49,
           "close": 480.84,
           "volume": 22318200.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 476.32,
-          "high": 484.24,
-          "low": 475.2,
-          "close": 477.73,
-          "volume": 34615102.0
         }
       ]
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 119.22,
-      "change": -4.4,
-      "changePercentage": -3.5593,
-      "volume": 296020776.0,
-      "dayHigh": 123.565,
-      "dayLow": 119.13,
+      "price": 119.785,
+      "change": 0.565,
+      "changePercentage": 0.47391,
+      "volume": 103544753.0,
+      "dayHigh": 123.83,
+      "dayLow": 119.615,
       "technical": {
         "breakoutTrigger20": 171.5,
-        "distanceToTriggerPct": -30.483965014577265,
+        "distanceToTriggerPct": -30.154518950437314,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 171.5,
-        "distanceTo4WeekHighPct": -30.483965014577265,
+        "distanceTo4WeekHighPct": -30.154518950437314,
         "high52WeekCalculated": 243.37,
-        "distanceTo52WeekHighPct": -51.01286107572831,
+        "distanceTo52WeekHighPct": -50.78070427743765,
         "ma20": 141.898,
         "ma50": 180.23680000000002,
-        "distanceToMA20Pct": -15.981902493340282,
-        "distanceToMA50Pct": -33.85368581776863,
+        "distanceToMA20Pct": -15.583729157563885,
+        "distanceToMA50Pct": -33.54020932462184,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 332933424.65,
-        "volumeRatio20": 0.889129039270224,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 333302223.9,
+        "volumeRatio20": 0.31066325267324446,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 28.81370162035094,
         "recentRange5Pct": 12.828477877592132,
         "previousRange5Pct": 21.25019756598704,
@@ -4306,16 +4306,24 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 121.53,
+          "high": 123.83,
+          "low": 119.63,
+          "close": 120.13,
+          "volume": 98108164.0
+        },
         {
           "date": "2026-12-15",
           "open": 123.14,
           "high": 123.57,
           "low": 119.11,
           "close": 119.22,
-          "volume": 296972391.0
+          "volume": 304348376.0
         },
         {
           "date": "2026-12-14",
@@ -6380,46 +6388,38 @@
           "low": 179.96,
           "close": 183.38,
           "volume": 167364900.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 181.08,
-          "high": 182.45,
-          "low": 179.11,
-          "close": 179.59,
-          "volume": 165138023.0
         }
       ]
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 415.79,
-      "change": 7.29,
-      "changePercentage": 1.78458,
-      "volume": 23622400.0,
-      "dayHigh": 426.25,
-      "dayLow": 403.6879,
+      "price": 438.63,
+      "change": 22.84,
+      "changePercentage": 5.49316,
+      "volume": 10166394.0,
+      "dayHigh": 445.7842,
+      "dayLow": 429.79,
       "technical": {
         "breakoutTrigger20": 555.01,
-        "distanceToTriggerPct": -25.084232716527623,
+        "distanceToTriggerPct": -20.96899154970181,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 555.01,
-        "distanceTo4WeekHighPct": -25.084232716527623,
+        "distanceTo4WeekHighPct": -20.96899154970181,
         "high52WeekCalculated": 658.52,
-        "distanceTo52WeekHighPct": -36.85992832412075,
+        "distanceTo52WeekHighPct": -33.39154467593999,
         "ma20": 443.6375,
         "ma50": 502.86199999999997,
-        "distanceToMA20Pct": -6.277084331238902,
-        "distanceToMA50Pct": -17.31528729552043,
+        "distanceToMA20Pct": -1.1287368628666417,
+        "distanceToMA50Pct": -12.773285712581185,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 34708201.75,
-        "volumeRatio20": 0.6805999391772004,
+        "averageVolume20": 34733917.8,
+        "volumeRatio20": 0.2926935584559943,
         "volumeStatus": "LOW",
         "boxRange10Pct": 22.369564677543515,
         "recentRange5Pct": 10.879336462291093,
@@ -6435,16 +6435,24 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 444.71,
+          "high": 445.7842,
+          "low": 429.79,
+          "close": 440.7136,
+          "volume": 9900757.0
+        },
         {
           "date": "2026-12-15",
           "open": 410.59,
           "high": 426.25,
           "low": 403.69,
           "close": 415.79,
-          "volume": 23384781.0
+          "volume": 23899102.0
         },
         {
           "date": "2026-12-14",
@@ -8509,47 +8517,39 @@
           "low": 214.14,
           "close": 215.98,
           "volume": 24478204.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 216.26,
-          "high": 218.2,
-          "low": 211.77,
-          "close": 217.6,
-          "volume": 28545200.0
         }
       ]
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 250.87,
-      "change": -2.41,
-      "changePercentage": -0.95152,
-      "volume": 37150929.0,
-      "dayHigh": 259.52,
-      "dayLow": 250.82,
+      "price": 247.96,
+      "change": -2.91,
+      "changePercentage": -1.15996,
+      "volume": 12489627.0,
+      "dayHigh": 249.715,
+      "dayLow": 245.56,
       "technical": {
         "breakoutTrigger20": 274.0,
-        "distanceToTriggerPct": -8.441605839416056,
+        "distanceToTriggerPct": -9.503649635036492,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 274.0,
-        "distanceTo4WeekHighPct": -8.441605839416056,
+        "distanceTo4WeekHighPct": -9.503649635036492,
         "high52WeekCalculated": 287.2,
-        "distanceTo52WeekHighPct": -12.649721448467965,
+        "distanceTo52WeekHighPct": -13.662952646239546,
         "ma20": 255.5855,
         "ma50": 256.51599999999996,
-        "distanceToMA20Pct": -1.844979468710073,
-        "distanceToMA50Pct": -2.201032294281824,
+        "distanceToMA20Pct": -2.983541711090809,
+        "distanceToMA50Pct": -3.3354644544589584,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 42574162.4,
-        "volumeRatio20": 0.8726167916341673,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 42685157.2,
+        "volumeRatio20": 0.29259882870947934,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 7.147156787993099,
         "recentRange5Pct": 4.659095469320604,
         "previousRange5Pct": 5.813815241945067,
@@ -8564,16 +8564,24 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 249.715,
+          "high": 249.715,
+          "low": 245.56,
+          "close": 247.015,
+          "volume": 11842764.0
+        },
         {
           "date": "2026-12-15",
           "open": 257.91,
           "high": 259.52,
           "low": 250.82,
           "close": 250.87,
-          "volume": 35218494.0
+          "volume": 37438390.0
         },
         {
           "date": "2026-12-14",
@@ -10638,71 +10646,71 @@
           "low": 226.8,
           "close": 229.11,
           "volume": 45683224.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 233.35,
-          "high": 233.38,
-          "low": 230.61,
-          "close": 232.38,
-          "volume": 35495100.0
         }
       ]
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 657.72,
-      "change": -1.42,
-      "changePercentage": -0.21543,
-      "volume": 11810259.0,
-      "dayHigh": 678.4125,
-      "dayLow": 657.72,
+      "price": 669.17,
+      "change": 11.45,
+      "changePercentage": 1.74086,
+      "volume": 4151620.0,
+      "dayHigh": 679.47998,
+      "dayLow": 661.551,
       "technical": {
         "breakoutTrigger20": 692.65,
-        "distanceToTriggerPct": -5.0429509853461285,
+        "distanceToTriggerPct": -3.3898794484949146,
         "breakoutStatus": "WATCH",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 692.65,
-        "distanceTo4WeekHighPct": -5.0429509853461285,
+        "distanceTo4WeekHighPct": -3.3898794484949146,
         "high52WeekCalculated": 779.82,
-        "distanceTo52WeekHighPct": -15.65745941371086,
+        "distanceTo52WeekHighPct": -14.189171860172866,
         "ma20": 630.773,
         "ma50": 651.4384,
-        "distanceToMA20Pct": 4.272059837691211,
-        "distanceToMA50Pct": 0.9642661531773511,
+        "distanceToMA20Pct": 6.087292893005869,
+        "distanceToMA50Pct": 2.7219150728603037,
         "aboveMA20": true,
         "aboveMA50": true,
         "ma20AboveMA50": false,
         "trendStatus": "NEUTRAL",
         "higherLow": true,
-        "averageVolume20": 15327124.05,
-        "volumeRatio20": 0.7705463178527612,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 15334508.9,
+        "volumeRatio20": 0.2707370693821176,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 11.278014298337204,
         "recentRange5Pct": 8.268855021492767,
         "previousRange5Pct": 7.526708972608226,
         "compressionRatio": 1.098601666622878,
-        "technicalScore": 7,
+        "technicalScore": 8,
         "technicalGrade": "EARLY",
         "technicalBreakdown": {
           "box": 2,
           "proximity": 2,
           "structure": 2,
           "compression": 0,
-          "highProximity": 0,
+          "highProximity": 1,
           "trigger": 1
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 668.9,
+          "high": 679.47998,
+          "low": 661.551,
+          "close": 666.5,
+          "volume": 3996817.0
+        },
         {
           "date": "2026-12-15",
           "open": 674.65,
           "high": 678.41,
           "low": 657.71,
           "close": 657.72,
-          "volume": 11785526.0
+          "volume": 11933223.0
         },
         {
           "date": "2026-12-14",
@@ -12767,47 +12775,39 @@
           "low": 660.05,
           "close": 661.53,
           "volume": 29874622.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 644.41,
-          "high": 648.85,
-          "low": 637.55,
-          "close": 639.6,
-          "volume": 11134305.0
         }
       ]
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 262.57,
-      "change": -4.02,
-      "changePercentage": -1.50793,
-      "volume": 29540183.0,
-      "dayHigh": 270.32,
-      "dayLow": 262.27,
+      "price": 260.9535,
+      "change": -1.6165,
+      "changePercentage": -0.61565,
+      "volume": 9261394.0,
+      "dayHigh": 263.39,
+      "dayLow": 259.89999,
       "technical": {
         "breakoutTrigger20": 301.68,
-        "distanceToTriggerPct": -12.964067886502262,
+        "distanceToTriggerPct": -13.49990055688146,
         "breakoutStatus": "FAR",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 301.68,
-        "distanceTo4WeekHighPct": -12.964067886502262,
+        "distanceTo4WeekHighPct": -13.49990055688146,
         "high52WeekCalculated": 408.61,
-        "distanceTo52WeekHighPct": -35.74068182374391,
+        "distanceTo52WeekHighPct": -36.136291329140256,
         "ma20": 279.925,
         "ma50": 301.8526,
-        "distanceToMA20Pct": -6.199874966508889,
-        "distanceToMA50Pct": -13.013835229512683,
+        "distanceToMA20Pct": -6.777351076181115,
+        "distanceToMA50Pct": -13.549361509557967,
         "aboveMA20": false,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "WEAK",
         "higherLow": false,
-        "averageVolume20": 37354918.15,
-        "volumeRatio20": 0.7907976904508356,
-        "volumeStatus": "NORMAL",
+        "averageVolume20": 37386309.35,
+        "volumeRatio20": 0.2477215366004026,
+        "volumeStatus": "LOW",
         "boxRange10Pct": 14.450337696035412,
         "recentRange5Pct": 8.795360018315721,
         "previousRange5Pct": 5.858685677984056,
@@ -12822,16 +12822,24 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 263.29,
+          "high": 263.39,
+          "low": 259.89999,
+          "close": 260.26,
+          "volume": 8886755.0
+        },
         {
           "date": "2026-12-15",
           "open": 268.84,
           "high": 270.32,
           "low": 262.23,
           "close": 262.57,
-          "volume": 29330704.0
+          "volume": 29958528.0
         },
         {
           "date": "2026-12-14",
@@ -14896,71 +14904,71 @@
           "low": 314.7,
           "close": 317.62,
           "volume": 31240924.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 315.89,
-          "high": 321.58,
-          "low": 314.1,
-          "close": 319.63,
-          "volume": 41838317.0
         }
       ]
     },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
-      "price": 177.96,
-      "change": 2.07,
-      "changePercentage": 1.17687,
-      "volume": 12618027.0,
-      "dayHigh": 182.415,
-      "dayLow": 175.5005,
+      "price": 180.105,
+      "change": 2.145,
+      "changePercentage": 1.20533,
+      "volume": 5240638.0,
+      "dayHigh": 182.79,
+      "dayLow": 177.2301,
       "technical": {
         "breakoutTrigger20": 192.22,
-        "distanceToTriggerPct": -7.418582873790447,
-        "breakoutStatus": "FAR",
+        "distanceToTriggerPct": -6.3026740193528275,
+        "breakoutStatus": "WATCH",
         "triggerTouchedToday": false,
         "high4WeekCalculated": 192.22,
-        "distanceTo4WeekHighPct": -7.418582873790447,
+        "distanceTo4WeekHighPct": -6.3026740193528275,
         "high52WeekCalculated": 212.94,
-        "distanceTo52WeekHighPct": -16.427162581008727,
+        "distanceTo52WeekHighPct": -15.419836573682733,
         "ma20": 171.2055,
         "ma50": 180.6162,
-        "distanceToMA20Pct": 3.9452587679718265,
-        "distanceToMA50Pct": -1.4706322024270135,
+        "distanceToMA20Pct": 5.198139078475861,
+        "distanceToMA50Pct": -0.2830310902344313,
         "aboveMA20": true,
         "aboveMA50": false,
         "ma20AboveMA50": false,
         "trendStatus": "NEUTRAL",
         "higherLow": false,
-        "averageVolume20": 19967524.65,
-        "volumeRatio20": 0.631927453260963,
+        "averageVolume20": 19995223.75,
+        "volumeRatio20": 0.2620944914407372,
         "volumeStatus": "LOW",
         "boxRange10Pct": 11.03922361504245,
         "recentRange5Pct": 11.03922361504245,
         "previousRange5Pct": 7.310075740188209,
         "compressionRatio": 1.510138062503608,
-        "technicalScore": 2,
+        "technicalScore": 5,
         "technicalGrade": "WEAK",
         "technicalBreakdown": {
           "box": 2,
-          "proximity": 0,
+          "proximity": 2,
           "structure": 0,
           "compression": 0,
           "highProximity": 0,
-          "trigger": 0
+          "trigger": 1
         },
-        "historyDays": 275
+        "historyDays": 276
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "open": 179.585,
+          "high": 182.79,
+          "low": 177.2301,
+          "close": 180.02,
+          "volume": 4773945.0
+        },
         {
           "date": "2026-12-15",
           "open": 179.81,
           "high": 182.42,
           "low": 175.5,
           "close": 177.96,
-          "volume": 12242549.0
+          "volume": 12796531.0
         },
         {
           "date": "2026-12-14",
@@ -17025,14 +17033,6 @@
           "low": 174.43,
           "close": 177.92,
           "volume": 29217800.0
-        },
-        {
-          "date": "2025-12-03",
-          "open": 170.14,
-          "high": 177.91,
-          "low": 168.83,
-          "close": 176.08,
-          "volume": 30541605.0
         }
       ]
     }
