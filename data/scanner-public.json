@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scanner": "Bullwerk Markets V1.1",
-  "generated_at": "2026-12-17T02:40:59.648929+00:00",
+  "generated_at": "2026-12-18T01:39:30.441405+00:00",
   "as_of": "2026-12-16",
   "market_gate": {
     "allowed": false,
@@ -21,7 +21,7 @@
     {
       "symbol": "KEYS",
       "name": "Keysight Technologies",
-      "score": 58.3,
+      "score": 60.0,
       "as_of": "2026-12-16"
     },
     {
