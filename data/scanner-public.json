@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scanner": "Bullwerk Markets V1.1",
-  "generated_at": "2026-12-23T02:45:11.404019+00:00",
-  "as_of": "2026-12-21",
+  "generated_at": "2026-12-25T02:43:24.195016+00:00",
+  "as_of": "2026-12-24",
   "market_gate": {
     "allowed": false,
     "farbe": null,
@@ -21,62 +21,62 @@
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "score": 77.8,
-      "as_of": "2026-12-21"
+      "score": 74.5,
+      "as_of": "2026-12-24"
     },
     {
-      "symbol": "KEYS",
-      "name": "Keysight Technologies",
-      "score": 58.3,
-      "as_of": "2026-12-21"
+      "symbol": "COHR",
+      "name": "Coherent",
+      "score": 56.7,
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake",
       "score": 56.7,
-      "as_of": "2026-12-21"
-    },
-    {
-      "symbol": "COHR",
-      "name": "Coherent",
-      "score": 55.0,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies",
+      "score": 55.0,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "KEYS",
+      "name": "Keysight Technologies",
       "score": 53.3,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
-      "score": 51.7,
-      "as_of": "2026-12-21"
+      "score": 50.0,
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "APH",
       "name": "Amphenol",
-      "score": 48.3,
-      "as_of": "2026-12-21"
+      "score": 50.0,
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "score": 40.5,
-      "as_of": "2026-12-21"
+      "score": 35.5,
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "INTC",
       "name": "Intel",
       "score": 33.7,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-24"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "score": 32.8,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-24"
     }
   ],
   "selection": [],
