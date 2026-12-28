@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:12:25.730837+00:00",
+  "updated": "2026-12-28T14:15:41.975984+00:00",
   "source": "Financial Modeling Prep",
   "version": "bullwerk-market-data-v6",
   "scoreVersion": "bullwerk-technical-v1",
@@ -48,7 +48,7 @@
           "highProximity": 3,
           "trigger": 1
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -2177,7 +2177,7 @@
           "highProximity": 0,
           "trigger": 1
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -4306,7 +4306,7 @@
           "highProximity": 0,
           "trigger": 0
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -6435,7 +6435,7 @@
           "highProximity": 0,
           "trigger": 1
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -8564,7 +8564,7 @@
           "highProximity": 3,
           "trigger": 2
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -10693,7 +10693,7 @@
           "highProximity": 2,
           "trigger": 2
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -12822,7 +12822,7 @@
           "highProximity": 1,
           "trigger": 2
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
@@ -14951,7 +14951,7 @@
           "highProximity": 3,
           "trigger": 2
         },
-        "historyDays": 275
+        "historyDays": 273
       },
       "history": [
         {
