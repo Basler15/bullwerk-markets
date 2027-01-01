@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scanner": "Bullwerk Markets V1.1",
-  "generated_at": "2026-12-31T02:56:03.103353+00:00",
-  "as_of": "2026-12-30",
+  "generated_at": "2027-01-01T03:01:22.136510+00:00",
+  "as_of": "2026-12-31",
   "market_gate": {
     "allowed": false,
     "farbe": null,
@@ -21,62 +21,62 @@
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "score": 74.5,
-      "as_of": "2026-12-30"
+      "score": 71.2,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake",
-      "score": 58.3,
-      "as_of": "2026-12-30"
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "score": 50.0,
-      "as_of": "2026-12-30"
+      "score": 60.0,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies",
       "score": 48.3,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "score": 43.3,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "KEYS",
       "name": "Keysight Technologies",
-      "score": 48.3,
-      "as_of": "2026-12-30"
+      "score": 43.3,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "COHR",
       "name": "Coherent",
-      "score": 45.0,
-      "as_of": "2026-12-30"
+      "score": 41.7,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "APH",
       "name": "Amphenol",
-      "score": 41.7,
-      "as_of": "2026-12-30"
+      "score": 40.0,
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "score": 35.5,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "score": 31.2,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     },
     {
       "symbol": "INTC",
       "name": "Intel",
       "score": 27.0,
-      "as_of": "2026-12-30"
+      "as_of": "2026-12-31"
     }
   ],
   "selection": [],
